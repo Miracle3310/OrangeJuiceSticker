@@ -1,5 +1,6 @@
 # Large binary files
 *.zip
+*.png
 
 # OS files
 .DS_Store
